@@ -184,3 +184,4 @@ ls --color=auto
 cp -r website-boilerplate toms-website
 find toms-website
 cp --help
+cp -r website-boilerplate toms-website
