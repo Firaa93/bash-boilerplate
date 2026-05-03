@@ -94,3 +94,4 @@ mv roboto.woff fonts/
 sind
 find
 mv lato.ttf fonts/
+mv menlo.otf fonts/
