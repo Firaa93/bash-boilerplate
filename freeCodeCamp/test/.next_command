@@ -104,3 +104,6 @@ mv index.html client/src/
 mv index.js client/src/
 find client
 find
+find
+mv lato.ttf fonts/
+mv index.js client/src/
