@@ -155,3 +155,9 @@ find client/assets/fonts
 touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 find
+rm -r fontsrm -r fonts
+rm -r fonts
+rm -r fonts
+find
+ls --color=auto
+rm --help
