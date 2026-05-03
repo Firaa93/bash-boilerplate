@@ -51,3 +51,4 @@ ls --color=auto -a
 cd .
 cd --help
 ls --color=auto --help
+ls --color=auto -a
