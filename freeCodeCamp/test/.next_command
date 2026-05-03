@@ -107,3 +107,4 @@ find
 find
 mv lato.ttf fonts/
 mv index.js client/src/
+mv styles.css client/src/
