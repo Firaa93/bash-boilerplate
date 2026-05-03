@@ -161,3 +161,4 @@ rm -r fonts
 find
 ls --color=auto
 rm --help
+rm -r fonts
